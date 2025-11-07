@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- SEO -->
+  <title>MotorMax — Taller Mecánico en Montevideo | Reparación y mantenimiento</title>
+  <meta name="description" content="MotorMax: taller mecánico en Montevideo. Mantenimiento, diagnóstico y reparación de vehículos. Pedí tu cita rápida por WhatsApp." />
+  <meta name="keywords" content="taller mecánico Montevideo, mecánica automotriz, reparación autos, servicio técnico, MotorMax" />
+  <meta name="author" content="MotorMax" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#8B0000" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="business.business" />
+  <meta property="og:title" content="MotorMax — Taller Mecánico en Montevideo" />
+  <meta property="og:description" content="Servicio integral de mecánica automotriz: diagnósticos, frenos, suspensión y mantenimiento preventivo. Reservá por WhatsApp." />
+  <meta property="og:url" content="https://www.motormax.uy/" />
+  <meta property="og:site_name" content="MotorMax" />
+  <meta property="og:locale" content="es_UY" />
+  <meta property="og:image" content="https://www.motormax.uy/img/cover-1200x630.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MotorMax — Taller Mecánico en Montevideo" />
+  <meta name="twitter:description" content="Mantenimiento y reparación vehicular profesional. Pedí tu cita rápida por WhatsApp." />
+  <meta name="twitter:image" content="https://www.motormax.uy/img/cover-1200x630.jpg" />
+
+  <!-- Canonical / Local -->
+  <link rel="canonical" href="https://www.motormax.uy/" />
+  <meta name="geo.region" content="UY-MO" />
+  <meta name="geo.placename" content="Montevideo, Uruguay" />
+  <meta name="geo.position" content="-34.901112;-56.164531" />
+  <meta name="ICBM" content="-34.901112, -56.164531" />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --red: #8B0000;       /* rojo oscuro */
+      --metal: #6b6f72;     /* gris metalizado */
+      --black: #111114;     /* negro profundo */
+      --bg: #f6f7f8;
+    }
+    body{font-family:'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, Arial; background:var(--bg); color:var(--black); -webkit-font-smoothing:antialiased;}
+    .navbar{background:linear-gradient(180deg, rgba(11,11,11,0.95), rgba(11,11,11,0.92));}
+    .brand{font-weight:700;color:#fff}
+    .accent{color:var(--red)}
+    .hero{
+      background: url('/img/hero-mechanic.jpg') center/cover no-repeat;
+      padding:6rem 0; position:relative; color:#fff;
+    }
+    .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0.35), rgba(0,0,0,0.6));}
+    .hero .container{position:relative;z-index:2}
+    .chip{background:rgba(0,0,0,0.35);padding:.35rem .6rem;border-radius:999px;font-size:.9rem;color:#fff}
+    .card-service{border:0;background:linear-gradient(180deg,#fff,#f8f8f8);box-shadow:0 8px 20px rgba(11,11,11,0.06)}
+    .btn-red{background:var(--red);border-color:var(--red);color:#fff}
+    .gallery-img{height:220px;object-fit:cover;width:100%;border-radius:.5rem;cursor:pointer}
+    .footer{background:var(--black);color:#fff}
+    .card:hover{transform:translateY(-6px);transition:.28s ease;box-shadow:0 12px 30px rgba(11,11,11,0.12)}
+    @media(min-width:992px){.hero{padding:8rem 0}.gallery-img{height:260px}}
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#inicio">
+        <div class="me-2" style="width:48px;height:48px;background:var(--red);border-radius:8px;display:grid;place-items:center;color:#fff;font-weight:800">MM</div>
+        <span class="brand">Motor<span class="accent">Max</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item ms-3"><a class="btn btn-red" href="https://wa.me/59897222111" target="_blank" rel="noopener">Cita rápida</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="inicio" class="hero mb-5">
+    <div class="container text-center text-md-start">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <span class="chip">Diagnóstico • Reparación • Mantenimiento</span>
+          <h1 class="display-5 mt-3">Servicio automotriz profesional en <span class="accent">MotorMax</span></h1>
+          <p class="lead mt-2" style="max-width:560px">Mecánicos especializados, equipamiento moderno y diagnósticos precisos para que tu vehículo vuelva a su mejor rendimiento.</p>
+          <div class="mt-4">
+            <a class="btn btn-light me-2" href="#servicios">Ver servicios</a>
+            <a class="btn btn-outline-light" href="#contacto">Pedí tu cita</a>
+          </div>
+        </div>
+        <div class="col-lg-5 d-none d-lg-block">
+          <img src="/img/hero-mechanic-side.jpg" alt="Mecánico trabajando en un auto moderno con herramientas" class="img-fluid rounded shadow">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SOBRE NOSOTROS -->
+  <section id="sobre" class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <h2>Sobre <span class="accent">MotorMax</span></h2>
+          <p class="text-muted">MotorMax es un taller mecánico en Montevideo con más de 15 años de experiencia. Ofrecemos diagnósticos computarizados, mecánica general, frenos, suspensión y mantenimiento preventivo con repuestos de calidad.</p>
+          <ul class="mb-3">
+            <li>Técnicos certificados y equipamiento moderno</li>
+            <li>Diagnóstico electrónico y control de calidad</li>
+            <li>Presupuestos transparentes y garantía en trabajos</li>
+          </ul>
+          <a class="btn btn-outline-secondary" href="#contacto">Solicitá presupuesto</a>
+        </div>
+        <div class="col-md-6 mt-4 mt-md-0">
+          <div class="card card-service p-3">
+            <div class="card-body d-flex gap-3 align-items-center">
+              <div style="width:72px;height:72px;border-radius:12px;background:var(--metal);display:grid;place-items:center;color:#fff;font-weight:700"><i class="fas fa-wrench"></i></div>
+              <div>
+                <h5 class="mb-1">Diagnóstico preciso</h5>
+                <p class="mb-0 text-muted">Lectura de fallas y planes de reparación ajustados a tu vehículo.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="py-5 bg-white">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Servicios</h2>
+        <a class="text-muted small" href="#contacto">Cita rápida por WhatsApp</a>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="card p-3 h-100">
+            <h5><i class="fas fa-car-battery me-2 text-muted"></i>Diagnóstico electrónico</h5>
+            <p class="text-muted small">Lectura de códigos, sensores y chequeo integral con escáner profesional.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <strong>Desde $900</strong>
+              <a class="btn btn-sm btn-outline-primary" href="https://wa.me/59897222111" target="_blank">Pedir</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card p-3 h-100">
+            <h5><i class="fas fa-cogs me-2 text-muted"></i>Mecánica general</h5>
+            <p class="text-muted small">Cambio de aceite, filtros, correas y mantenimiento completo.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <strong>Desde $1200</strong>
+              <a class="btn btn-sm btn-outline-primary" href="#contacto">Consultar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card p-3 h-100">
+            <h5><i class="fas fa-car-side me-2 text-muted"></i>Frenos & Suspensión</h5>
+            <p class="text-muted small">Reparación y puesta a punto de frenos, amortiguadores y geometría.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <strong>Desde $1400</strong>
+              <a class="btn btn-sm btn-outline-primary" href="#contacto">Solicitar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA / PROYECTOS -->
+  <section id="galeria" class="py-5">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Trabajos realizados</h2>
+        <p class="text-muted small mb-0">Reparaciones • Restauraciones • Puesta a punto</p>
+      </div>
+      <div class="row g-3 mt-2">
+        <div class="col-6 col-md-3"><img src="/img/work-1.jpg" class="gallery-img" alt="Restauración de motor" data-bs-toggle="modal" data-bs-target="#lightbox"></div>
+        <div class="col-6 col-md-3"><img src="/img/work-2.jpg" class="gallery-img" alt="Cambio de frenos" data-bs-toggle="modal" data-bs-target="#lightbox"></div>
+        <div class="col-6 col-md-3"><img src="/img/work-3.jpg" class="gallery-img" alt="Diagnóstico con escáner" data-bs-toggle="modal" data-bs-target="#lightbox"></div>
+        <div class="col-6 col-md-3"><img src="/img/work-4.jpg" class="gallery-img" alt="Puesta a punto" data-bs-toggle="modal" data-bs-target="#lightbox"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="modal fade" id="lightbox" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content bg-transparent border-0">
+        <div class="modal-body p-0">
+          <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal"></button>
+          <img src="" alt="" id="lightbox-img" class="w-100 rounded">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-start g-4">
+        <!-- INFO -->
+        <div class="col-lg-6">
+          <h2 class="mb-3">Contacto</h2>
+          <p class="text-muted"><i class="fas fa-map-marker-alt me-2"></i>Av. Dámaso Antonio Larrañaga 1324, Montevideo<br>
+            <i class="fab fa-whatsapp me-2 text-success"></i>
+            <a href="https://wa.me/59897222111" target="_blank" class="text-success fw-semibold text-decoration-none">+598 97 222 111</a>
+          </p>
+
+          <ul class="list-unstyled mb-4">
+            <li><strong>Horario:</strong> Lun - Vie 08:00 - 18:00 • Sáb 08:00 - 13:00</li>
+            <li class="mt-2"><strong>Redes:</strong>
+              <a href="https://www.instagram.com/motormax" target="_blank" class="text-dark text-decoration-none me-3"><i class="fab fa-instagram text-danger"></i> Instagram</a>
+              <a href="https://www.facebook.com/motormax" target="_blank" class="text-dark text-decoration-none"><i class="fab fa-facebook-f text-primary"></i> Facebook</a>
+            </li>
+          </ul>
+
+          <!-- MAPA -->
+          <div class="ratio ratio-16x9 rounded shadow-sm">
+            <iframe
+              src="https://www.google.com/maps?q=Av.+D%C3%A1maso+Antonio+Larra%C3%B1aga+1324,+Montevideo&output=embed"
+              width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- FORM -->
+        <div class="col-lg-6">
+          <div class="card shadow-sm border-0 p-4">
+            <h5 class="mb-3"><i class="fas fa-envelope-open-text me-2 text-secondary"></i> Pedí tu cita / Consultas</h5>
+            <form id="contactForm">
+              <div class="mb-3">
+                <label class="form-label">Nombre</label>
+                <input type="text" id="name" class="form-control" placeholder="Tu nombre" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Teléfono / WhatsApp</label>
+                <input type="tel" id="phone" class="form-control" placeholder="+598 ..." inputmode="tel">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Correo</label>
+                <input type="email" id="email" class="form-control" placeholder="tu@email.com">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Mensaje / Detalle del servicio</label>
+                <textarea id="message" rows="4" class="form-control" placeholder="Contanos qué necesita tu vehículo..." required></textarea>
+              </div>
+              <button class="btn btn-success w-100" type="submit"><i class="fab fa-whatsapp me-2"></i> Enviar por WhatsApp & Email</button>
+              <small class="text-muted d-block mt-2">Se abrirá WhatsApp y, como alternativa, tu cliente de correo.</small>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer py-3 mt-5 border-top bg-white">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center text-muted">
+      <div>
+        <strong class="text-dark">MotorMax</strong><br>
+        <small>Av. Dámaso Antonio Larrañaga 1324 • Montevideo • Tel: +598 97 222 111</small>
+      </div>
+      <div class="text-md-end">
+        <small>© <span id="year"></span> MotorMax</small><br>
+        <small>Desarrollado por <a href="https://www.noblecodeweb.uy" target="_blank" class="text-dark fw-semibold text-decoration-none">Noble Code Web</a></small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Año dinámico
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Lightbox para galería
+    document.querySelectorAll('.gallery-img').forEach(img => {
+      img.addEventListener('click', e => {
+        const src = e.target.getAttribute('src');
+        const alt = e.target.getAttribute('alt') || '';
+        document.getElementById('lightbox-img').setAttribute('src', src);
+        document.getElementById('lightbox-img').setAttribute('alt', alt);
+      });
+    });
+
+    // Formulario: abrir WhatsApp y mail (manteniendo funcionalidad)
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if(!name || !message){
+        alert('Por favor completá tu nombre y descripción del servicio requerido.');
+        return;
+      }
+
+      // Preparar texto para WhatsApp
+      const waMessage = `Hola! 👋 Soy ${name}.%0A📞 Teléfono: ${phone || 'No especificado'}%0A✉️ Correo: ${email || 'No especificado'}%0A%0A📝 Servicio requerido:%0A${encodeURIComponent(message)}`;
+      window.open(`https://wa.me/59897222111?text=${waMessage}`, '_blank');
+
+      // Abrir cliente de correo como alternativa
+      const subject = encodeURIComponent('Cita / Consulta desde sitio - MotorMax');
+      const body = encodeURIComponent(`Nombre: ${name}\nTeléfono: ${phone}\nCorreo: ${email}\n\nDetalle del servicio:\n${message}`);
+      window.location.href = `mailto:contacto@motormax.uy?subject=${subject}&body=${body}`;
+    });
+
+    // Navbar sombra al hacer scroll
+    window.addEventListener('scroll', ()=> {
+      document.querySelector('.navbar').classList.toggle('shadow-sm', window.scrollY > 50);
+    });
+
+    // Smooth scroll para anclas
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e){
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+      });
+    });
+  </script>
+
+  <!-- JSON-LD Schema (Automotive business) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"AutomotiveBusiness",
+    "name":"MotorMax",
+    "url":"https://www.motormax.uy/",
+    "telephone":"+59897222111",
+    "email":"contacto@motormax.uy",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"Av. Dámaso Antonio Larrañaga 1324",
+      "addressLocality":"Montevideo",
+      "addressCountry":"UY"
+    },
+    "geo":{"@type":"GeoCoordinates","latitude":-34.901112,"longitude":-56.164531},
+    "image":"https://www.motormax.uy/img/cover-1200x630.jpg",
+    "description":"Taller mecánico en Montevideo. Diagnósticos, reparaciones y mantenimiento preventivo para todo tipo de vehículos.",
+    "openingHours":"Mo-Fr 08:00-18:00, Sa 08:00-13:00",
+    "priceRange":"$$",
+    "sameAs":["https://www.instagram.com/motormax","https://www.facebook.com/motormax"]
+  }
+  </script>
+</body>
+</html>
